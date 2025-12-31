@@ -1,0 +1,36 @@
+.gradient-custom-3 {
+    background: #84fab0;
+    
+    background: -webkit-linear-gradient(120deg, rgba(132,250,176,0.7) 0%, rgba(255,175,189,0.5) 50%, rgba(143,211,244,0.7) 100%);
+    
+    background: linear-gradient(120deg, rgba(132,250,176,0.7) 0%, rgba(255,175,189,0.5) 50%, rgba(143,211,244,0.7) 100%);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.18);
+    animation: gradientMove 8s ease-in-out infinite;
+}
+.gradient-custom-4 {
+    background: #84fab0;
+    
+    background: -webkit-linear-gradient(120deg, rgba(132,250,176,1) 0%, rgba(255,175,189,0.8) 50%, rgba(143,211,244,1) 100%);
+    
+    background: linear-gradient(120deg, rgba(132,250,176,1) 0%, rgba(255,175,189,0.8) 50%, rgba(143,211,244,1) 100%);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.18);
+    animation: gradientMove 8s ease-in-out infinite;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
